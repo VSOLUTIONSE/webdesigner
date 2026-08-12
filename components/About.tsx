@@ -1,8 +1,8 @@
 import { bioImg } from "@/public/assets";
 import Image from "next/image";
 import SectionTitle from "./SectionTitle";
-import { AiFillThunderbolt } from "react-icons/ai";
-import { motion } from "framer-motion";
+import { AiFillThunderbolt } from "@/components/IconCompat";
+import { motion } from "@/components/MotionCompat";
 
 const About = () => {
   return (

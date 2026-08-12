@@ -1,5 +1,5 @@
-import { motion } from "framer-motion";
-import { TiArrowForward } from "react-icons/ti";
+import { motion } from "@/components/MotionCompat";
+import { TiArrowForward } from "@/components/IconCompat";
 
 const ReactBD = () => {
   return (

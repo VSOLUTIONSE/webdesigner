@@ -8,11 +8,11 @@ export function AboutSection() {
   return (
     <section
       id="about"
-      className="overflow-hidden relative py-12 md:py-20"
+      className="overflow-hidden relative py-28 md:py-40 border-b border-white/10"
     >
       <div className="mx-auto max-w-7xl relative z-20 px-6">
         <div className="relative overflow-visible">
-          <div className="flex gap-6 bg-[#0b1387]/30 w-full max-w-xl mx-auto h-fit p-10 items-end text-xl font-bold md:text-2xl lg:text-3xl">
+          <div className="flex gap-6 bg-[#18231b] border border-white/10 w-full max-w-xl mx-auto h-fit p-8 md:p-10 items-end text-xl font-bold md:text-2xl lg:text-3xl rounded-2xl">
             <div className="font-semibold text-xl text-textLight">
               <div>/ HTML &amp; CSS</div>
               <div>/ REACT &amp; NEXT.JS</div>
@@ -45,12 +45,9 @@ export function AboutSection() {
         </div>
 
         <div className="md:mt-[450px] mt-10">
-          <p className="mx-auto max-w-2xl font-mono text-center text-sm font-medium tracking-wide md:text-base text-textDark">
-            BUILDING POLISHED, CONVERSION-READY LANDING PAGES
-            <br />
-            AND MULTI-PAGE WEBSITES WITH MODERN
-            <br />
-            FRONTEND FRAMEWORKS AND PIXEL-PERFECT CRAFT
+          <p className="eyebrow mx-auto mb-5 text-center">A small practice with a large attention span</p>
+          <p className="mx-auto max-w-3xl text-center text-2xl md:text-4xl font-semibold leading-tight tracking-[-.05em] text-textLight">
+            Building polished, conversion-ready landing pages and multi-page websites with modern frontend frameworks and pixel-perfect craft.
           </p>
         </div>
         <div className="flex justify-center pt-6">
@@ -59,12 +56,12 @@ export function AboutSection() {
               size={"lg"}
               className="border border-textGold text-textGold bg-transparent hover:bg-hoverColor rounded-[40px]"
             >
-              Get in touch
+              Let’s work together ↗
             </Button>
           </a>
         </div>
 
-          <div className="hidden md:flex mt-20 items-end justify-between">
+           <div className="hidden md:flex mt-24 items-end justify-between">
           <div className="relative">
             <div className="w-60 h-36 shadow-lg border border-textGold/20 rounded-md overflow-hidden mb-8 md:mb-0">
             <Image
@@ -94,14 +91,14 @@ export function AboutSection() {
           <div>
             <div className="flex items-center md:justify-end gap-2">
               <span className="text-lg font-medium tracking-wider text-textDark">
-                RECENT WORK
+                 SELECTED WORK
               </span>
               <ArrowDownRight className="w-6 h-6 text-textGold" />
             </div>
 
             <div className="mt-3 md:text-right">
               <h2 className="text-3xl md:text-5xl uppercase tracking-[-4px] text-textLight">
-                Pixel-Perfect Frontend
+                 Interfaces with intent
               </h2>
             </div>
           </div>

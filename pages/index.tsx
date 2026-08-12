@@ -17,10 +17,10 @@ export default function Home() {
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="icon" href="/logo.ico" />
       </Head>
-      <main className="w-full overflow-x-hidden font-bodyFont bg-bodyColor text-textLight">
+        <main className="w-full overflow-x-hidden font-bodyFont bg-bodyColor text-textLight">
         <Navbar />
         <HeroScroll />
-        <div className="w-full mx-auto p-4">
+          <div className="w-full mx-auto px-5 md:px-10">
           <AboutSection />
           <Experience />
           <Projects />

@@ -5,9 +5,7 @@ import {
   varysoft,
 } from "@/public/assets";
 import Image from "next/image";
-import SectionTitle from "./SectionTitle";
-import { RxOpenInNewWindow } from "react-icons/rx";
-import { motion } from "framer-motion";
+import { motion } from "@/components/MotionCompat";
 
 const projects = [
   {
@@ -42,9 +40,12 @@ const projects = [
 
 const Projects = () => {
   return (
-    <section id="project" className="py-24 mx-auto max-w-container lgl:px-20">
-      <SectionTitle title="Some Things I have Built" titleNo="03" />
-      <div className="flex flex-col items-center justify-center w-full mt-10 gap-28">
+    <section id="project" className="py-28 mx-auto max-w-container lgl:px-10 border-b border-white/10">
+      <div className="flex items-end justify-between gap-6 mb-16">
+        <div><div className="eyebrow mb-4">02 / Selected work</div><h2 className="text-4xl md:text-6xl font-extrabold tracking-[-.07em]">Built for brands<br className="hidden md:block" /> that move.</h2></div>
+        <a href="mailto:femmaje@gmail.com" className="pill hidden md:block hover:border-textGold hover:text-textGold">Get in touch ↗</a>
+      </div>
+      <div className="flex flex-col items-center justify-center w-full gap-24">
         {projects.map((project, index) => (
           <motion.div
             key={project.title}
@@ -52,7 +53,7 @@ const Projects = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className={`flex flex-col gap-6 w-full ${
+            className={`flex flex-col gap-8 w-full ${
               index % 2 === 0 ? "xl:flex-row" : "xl:flex-row-reverse"
             }`}
           >
@@ -77,10 +78,11 @@ const Projects = () => {
                   : "items-start text-left xl:-mr-16"
               }`}
             >
-              <div>
-                <h3 className="text-xl md:text-2xl font-bold">{project.title}</h3>
+               <div>
+                 <div className="eyebrow mb-3">0{index + 1} / Case study</div>
+                 <h3 className="text-2xl md:text-4xl font-bold tracking-[-.05em]">{project.title}</h3>
               </div>
-              <p className="bg-[#0b1387]/30 text-sm md:text-base p-2 md:p-6 rounded-md text-textDark">
+               <p className="bg-[#18231b] border border-white/10 text-sm md:text-base p-5 md:p-6 rounded-2xl text-textDark leading-relaxed">
                 {project.desc}
               </p>
               <ul
@@ -88,8 +90,8 @@ const Projects = () => {
                   index % 2 === 0 ? "xl:justify-end" : ""
                 }`}
               >
-                {project.tech.map((t) => (
-                  <li key={t}>{t}</li>
+                 {project.tech.map((t) => (
+                   <li className="pill" key={t}>{t}</li>
                 ))}
               </ul>
               <div className="flex gap-4 text-2xl">
@@ -98,7 +100,7 @@ const Projects = () => {
                   href={project.link}
                   target="_blank"
                 >
-                  <RxOpenInNewWindow />
+                   <span className="text-sm font-semibold tracking-wide">View live project ↗</span>
                 </a>
               </div>
             </div>

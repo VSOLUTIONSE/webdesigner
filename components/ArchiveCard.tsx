@@ -1,6 +1,5 @@
-import { FaRegFolder } from "react-icons/fa";
-import { RxOpenInNewWindow } from "react-icons/rx";
-import { motion } from "framer-motion";
+import { FaRegFolder, RxOpenInNewWindow } from "@/components/IconCompat";
+import { motion } from "@/components/MotionCompat";
 
 interface Props {
   title: string;

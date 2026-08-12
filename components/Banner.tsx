@@ -1,4 +1,4 @@
-import { motion, useScroll, useTransform } from "framer-motion";
+import { motion, useScroll, useTransform } from "@/components/MotionCompat";
 import { useRef } from "react";
 
 const Banner = () => {

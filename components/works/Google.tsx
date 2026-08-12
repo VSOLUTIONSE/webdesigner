@@ -1,5 +1,5 @@
-import { TiArrowForward } from "react-icons/ti";
-import { motion } from "framer-motion";
+import { TiArrowForward } from "@/components/IconCompat";
+import { motion } from "@/components/MotionCompat";
 const Google = () => {
   return (
     <motion.div

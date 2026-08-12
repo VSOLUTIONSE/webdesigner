@@ -1,6 +1,6 @@
 import { useState } from "react";
 import ArchiveCard from "./ArchiveCard";
-import { motion } from "framer-motion";
+import { motion } from "@/components/MotionCompat";
 
 const Archive = () => {
   const [showMore, setShowMore] = useState(false);

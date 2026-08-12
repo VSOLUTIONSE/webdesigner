@@ -1,7 +1,5 @@
-import { TbBrandGithub } from "react-icons/tb";
-import { FaXTwitter } from "react-icons/fa6";
-import { SlSocialLinkedin } from "react-icons/sl";
-import { motion } from "framer-motion";
+import { FaXTwitter, SlSocialLinkedin, TbBrandGithub } from "@/components/IconCompat";
+import { motion } from "@/components/MotionCompat";
 
 const LeftSide = () => {
   return (
