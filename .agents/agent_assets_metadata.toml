@@ -1,0 +1,9 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "PH386zhpeQYlTCR2Z2eql"
+uri = "file://design-system/top-rated-studio.html"
+type = "text"
+title = "Top Rated Studio Design System"
+description = "Approval preview: extracted navy/lime portfolio tokens, editorial components, proof-led content patterns, and restrained motion rules."
