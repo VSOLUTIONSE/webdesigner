@@ -1,18 +1,12 @@
-import { useRef } from "react";
-import { logo } from "@/public/assets";
-import Image from "next/image";
+"use client";
+
+import { useRef, useState } from "react";
 import Link from "next/link";
-import { useState } from "react";
-import {
-  FaXTwitter,
-  MdOutlineClose,
-  SlSocialFacebook,
-  SlSocialInstagram,
-  SlSocialLinkedin,
-  SlSocialYoutube,
-  TbBrandGithub,
-} from "@/components/IconCompat";
-import { motion } from "@/components/MotionCompat";
+import { FaXTwitter } from "react-icons/fa6";
+import { MdOutlineClose } from "react-icons/md";
+import { SlSocialLinkedin } from "react-icons/sl";
+import { TbBrandGithub } from "react-icons/tb";
+import { motion } from "motion/react";
 
 const Navbar = () => {
   const ref = useRef<string | any>("");
@@ -221,7 +215,7 @@ const Navbar = () => {
                     </motion.li>
                   </Link>
                 </ul>
-                <a href="/assets/resume_cv.pdf" download>
+                <a href="/assets/cv.pdf" download>
                   <motion.button
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}

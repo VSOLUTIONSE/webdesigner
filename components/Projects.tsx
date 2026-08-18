@@ -1,40 +1,37 @@
-import {
-  VALanding,
-  landingPromptEng,
-  landingRiftStories,
-  varysoft,
-} from "@/public/assets";
+"use client";
+
+import { VALanding, landingPromptEng, landingRiftStories, varysoft } from "@/lib/assets";
 import Image from "next/image";
-import { motion } from "@/components/MotionCompat";
+import { motion } from "motion/react";
 
 const projects = [
   {
     title: "Landing for VA",
     img: VALanding,
-    tech: ["HTML5", "CSS3 (Flexbox/Grid)", "JavaScript", "React", "Tailwind CSS"],
+    features: ["Enquiry-led CTA", "Service showcase", "Responsive layout", "Conversion path"],
     link: "https://my-bee-s.vercel.app/",
-    desc: "Portfolio landing page for a Virtual assistant.",
+    desc: "Made a virtual assistant’s offer easier to understand at a glance, with a confident path from first impression to enquiry.",
   },
   {
     title: "Portfolio Prompt Engineer",
     img: landingPromptEng,
-    tech: ["React", "Figma to Code", "Tailwind CSS", "Responsive Design", "SEO & WCAG"],
+    features: ["Case-study sections", "Portfolio showcase", "Accessible hierarchy", "SEO-ready structure"],
     link: "https://myaipromptengineer.vercel.app/",
-    desc: "AI prompt engineer.",
+    desc: "Turned a technical personal brand into a clear offer with a focused narrative and accessible visual hierarchy.",
   },
   {
     title: "Rift Stories",
     img: landingRiftStories,
-    tech: ["Next.js", "JavaScript", "Tailwind CSS", "Form Handling", "Analytics (GA4)"],
+    features: ["Story publishing", "Contact & form handling", "GA4 analytics", "Audience engagement"],
     link: "https://riftstories.vercel.app/",
-    desc: "Rift stories african creator.",
+    desc: "Created a story-led platform that gives an African creator a more memorable way to share and grow an audience.",
   },
   {
     title: "VarySoft Technologies",
     img: varysoft,
-    tech: ["React", "Tailwind", "Core Web Vitals", "Form Integration", "NextAuth"],
+    features: ["Service overview", "Lead capture", "Trust-focused copy", "Scannable layout"],
     link: "https://varysofttechnologies.vercel.app/",
-    desc: "ALL-in-one software provider.",
+    desc: "Shaped a broad software offer into a clearer digital front door built for trust, scanning, and action.",
   },
 ];
 
@@ -90,8 +87,8 @@ const Projects = () => {
                   index % 2 === 0 ? "xl:justify-end" : ""
                 }`}
               >
-                 {project.tech.map((t) => (
-                   <li className="pill" key={t}>{t}</li>
+                 {project.features.map((feature) => (
+                   <li className="pill" key={feature}>{feature}</li>
                 ))}
               </ul>
               <div className="flex gap-4 text-2xl">

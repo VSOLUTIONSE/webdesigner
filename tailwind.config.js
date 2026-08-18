@@ -2,8 +2,8 @@
 module.exports = {
   content: [
     "./app/**/*.{js,ts,jsx,tsx}",
-    "./pages/**/*.{js,ts,jsx,tsx}",
     "./components/**/*.{js,ts,jsx,tsx}",
+    "./lib/**/*.{js,ts,jsx,tsx}",
   ],
   theme: {
     maxWidth: {
@@ -32,8 +32,8 @@ module.exports = {
          hoverColor: "rgba(183,227,91,0.12)",
       },
       fontFamily: {
-         bodyFont: ["Manrope", "sans-serif"],
-         titleFont: ["Manrope", "sans-serif"],
+         bodyFont: ["var(--font-manrope)", "sans-serif"],
+         titleFont: ["var(--font-manrope)", "sans-serif"],
       },
       boxShadow: {
         navbarShadow: " 0 10px 30px -10px rgba(2,12,27,0.7)",

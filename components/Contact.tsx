@@ -1,4 +1,6 @@
-import { motion } from "@/components/MotionCompat";
+"use client";
+
+import { motion } from "motion/react";
 
 const Contact = () => {
   return (
@@ -21,7 +23,7 @@ const Contact = () => {
         viewport={{ once: true }}
         transition={{ duration: 0.5, delay: 0.1 }}
         className="text-4xl font-semibold sml:text-5xl font-titleFont"
-        >Let’s build something<br className="md:hidden" /> considered.</motion.h2>
+        >Let’s build something<br className="md:hidden" /> people choose.</motion.h2>
       <motion.p
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -30,9 +32,8 @@ const Contact = () => {
         className="max-w-[600px] text-center text-textDark leading-relaxed"
       >
         
-        Building conversion-ready landing pages, waitlist sites, and
-        multi-page web experiences with modern frontend frameworks.
-        Open to freelance opportunities and AI-assisted frontend work.
+        If your website needs to do more than look good — if it needs to explain
+        the value, earn trust, and create momentum — let’s talk.
       </motion.p>
 
       <motion.a
@@ -43,7 +44,7 @@ const Contact = () => {
         href="mailto:femmaje@gmail.com"
       >
         <button className="w-40 mt-6 text-sm tracking-wider duration-300 border rounded-md h-14 border-textGold font-titleFont text-textGold hover:bg-hoverColor">
-          Send an email ↗
+          Start a conversation ↗
         </button>
       </motion.a>
     </section>
