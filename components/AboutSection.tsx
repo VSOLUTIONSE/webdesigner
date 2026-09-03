@@ -2,7 +2,7 @@ import React from "react";
 import { ArrowDownRight } from "@aliimam/icons";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
-import { bioImg, VALanding, landingPromptEng, landingRiftStories } from "@/lib/assets";
+import { bioImg, rifthub, drmoz, olaWiwy } from "@/lib/assets";
 
 export function AboutSection() {
   return (
@@ -56,7 +56,7 @@ export function AboutSection() {
               size={"lg"}
               className="border border-textGold text-textGold bg-transparent hover:bg-hoverColor rounded-[40px]"
             >
-              Let’s work together ↗
+              Let\u2019s work together \u2197
             </Button>
           </a>
         </div>
@@ -65,24 +65,24 @@ export function AboutSection() {
           <div className="relative">
             <div className="w-60 h-36 shadow-lg border border-textGold/20 rounded-md overflow-hidden mb-8 md:mb-0">
             <Image
-              src={landingRiftStories}
-              alt="Rift Stories"
+              src={rifthub}
+              alt="Rift Hub"
               className="w-full h-full object-cover"
               sizes="240px"
             />
             </div>
             <div className="w-60 h-36 absolute left-6 -top-6 shadow-lg border border-textGold/20 rounded-md overflow-hidden mb-8 md:mb-0">
               <Image
-                src={landingPromptEng}
-                alt="Portfolio Prompt Engineer"
+                src={drmoz}
+                alt="Dr Moz Aesthetics"
                 className="w-full h-full object-cover"
                 sizes="240px"
               />
             </div>
             <div className="w-60 h-36 absolute left-12 -top-12 shadow-lg border border-textGold/20 rounded-md overflow-hidden mb-8 md:mb-0">
               <Image
-                src={VALanding}
-                alt="Landing for VA"
+                src={olaWiwy}
+                alt="OLA-Wear-It-Your-Way"
                 className="w-full h-full object-cover"
                 sizes="240px"
               />

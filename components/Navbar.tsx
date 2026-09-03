@@ -2,7 +2,6 @@
 
 import { useRef, useState } from "react";
 import Link from "next/link";
-import { FaXTwitter } from "react-icons/fa6";
 import { MdOutlineClose } from "react-icons/md";
 import { SlSocialLinkedin } from "react-icons/sl";
 import { TbBrandGithub } from "react-icons/tb";
@@ -246,18 +245,7 @@ const Navbar = () => {
                     target="_blank"
                   >
                     <span className="w-10 h-10 text-xl bg-bodyColor border-[1px] border-zinc-700 hover:border-textGold text-zinc-200 rounded-full inline-flex items-center justify-center hover:text-textGold cursor-pointer hover:-translate-y-2 transition-all duration-300">
-                      <SlSocialLinkedin />
-                    </span>
-                  </motion.a>
-                  <motion.a
-                    initial={{ y: 20, opacity: 0 }}
-                    animate={{ y: 0, opacity: 1 }}
-                    transition={{ delay: 0.95, ease: "easeIn" }}
-                    href="https://x.com/FOEmmanuel2"
-                    target="_blank"
-                  >
-                    <span className="w-10 h-10 text-xl bg-bodyColor border-[1px] border-zinc-700 hover:border-textGold text-zinc-200 rounded-full inline-flex items-center justify-center hover:text-textGold cursor-pointer hover:-translate-y-2 transition-all duration-300">
-                      <FaXTwitter />
+                            <SlSocialLinkedin />
                     </span>
                   </motion.a>
                 </div>

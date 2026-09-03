@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   title: "Favour Emmanuel | Top Rated Web Developer",
   description:
     "Favour Emmanuel designs and builds premium websites that make businesses easier to understand, trust, and choose.",
-  icons: { icon: "/logo.ico" },
+  icons: { icon: "/assets/images/bio.jpg" },
 };
 
 export const viewport: Viewport = {

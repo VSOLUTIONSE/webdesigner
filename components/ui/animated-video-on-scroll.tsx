@@ -133,9 +133,28 @@ export const HeroVideo = React.forwardRef<
   const { scrollYProgress } = useContainerScrollContext()
   const scale = useTransform(scrollYProgress, [0, 0.8], [0.7, 1])
 
+  // Respect reduced-motion: don't force-loop background footage.
+  const videoRef = React.useRef<HTMLVideoElement>(null)
+  React.useEffect(() => {
+    const video = videoRef.current
+    if (!video) return
+    const media = window.matchMedia("(prefers-reduced-motion: reduce)")
+    const apply = () => {
+      if (media.matches) video.pause()
+      else video.play().catch(() => {})
+    }
+    apply()
+    media.addEventListener("change", apply)
+    return () => media.removeEventListener("change", apply)
+  }, [])
+
   return (
     <motion.video
-      ref={ref}
+      ref={(node) => {
+        videoRef.current = node
+        if (typeof ref === "function") ref(node)
+        else if (ref) (ref as React.MutableRefObject<HTMLVideoElement | null>).current = node
+      }}
       className={cn(
         "relative z-10 w-auto h-auto max-h-full max-w-full ",
         className
@@ -144,6 +163,7 @@ export const HeroVideo = React.forwardRef<
       muted
       loop
       playsInline
+      preload="auto"
       style={{ scale, ...style }}
       {...props}
     />
@@ -202,7 +222,7 @@ export const ContainerInset = React.forwardRef<
       <motion.div
         ref={ref}
         className={cn(
-          "relateive pointer-events-none overflow-hidden",
+          "relative pointer-events-none overflow-hidden",
           className
         )}
         style={{

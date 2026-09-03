@@ -1,37 +1,30 @@
 "use client";
 
-import { VALanding, landingPromptEng, landingRiftStories, varysoft } from "@/lib/assets";
+import { rifthub, drmoz, olaWiwy } from "@/lib/assets";
 import Image from "next/image";
 import { motion } from "motion/react";
 
 const projects = [
   {
-    title: "Landing for VA",
-    img: VALanding,
-    features: ["Enquiry-led CTA", "Service showcase", "Responsive layout", "Conversion path"],
-    link: "https://my-bee-s.vercel.app/",
-    desc: "Made a virtual assistant’s offer easier to understand at a glance, with a confident path from first impression to enquiry.",
+    title: "Rift Hub",
+    img: rifthub,
+    features: ["AI Storytelling & Cinematic Generation", "Brand Films & UGC", "Prompt Engineering", "Smooth Scrolling Animations"],
+    link: "https://rifthub-seven.vercel.app/",
+    desc: "A personal portfolio website designed to showcase AI-generated cinematic films, commercials, and UGC-style content. Built to attract brands looking for engaging, results-driven content across platforms like TikTok, Instagram Reels, and YouTube.",
   },
   {
-    title: "Portfolio Prompt Engineer",
-    img: landingPromptEng,
-    features: ["Case-study sections", "Portfolio showcase", "Accessible hierarchy", "SEO-ready structure"],
-    link: "https://myaipromptengineer.vercel.app/",
-    desc: "Turned a technical personal brand into a clear offer with a focused narrative and accessible visual hierarchy.",
+    title: "Dr Moz Aesthetics",
+    img: drmoz,
+    features: ["Video Hero Section", "Treatments Catalog", "Shopping Cart", "Booking Flow", "Paystack Payments", "GSAP Animations"],
+    link: "https://drmozaesthetics.vercel.app/",
+    desc: "A premium booking web app for a doctor-led skin clinic in Smethwick, Birmingham (UK). Features a treatments catalog of 18 treatments across 4 categories, a localStorage-persisted shopping cart, a complete booking flow with Paystack payment integration, and GSAP scroll-triggered reveals.",
   },
   {
-    title: "Rift Stories",
-    img: landingRiftStories,
-    features: ["Story publishing", "Contact & form handling", "GA4 analytics", "Audience engagement"],
-    link: "https://riftstories.vercel.app/",
-    desc: "Created a story-led platform that gives an African creator a more memorable way to share and grow an audience.",
-  },
-  {
-    title: "VarySoft Technologies",
-    img: varysoft,
-    features: ["Service overview", "Lead capture", "Trust-focused copy", "Scannable layout"],
-    link: "https://varysofttechnologies.vercel.app/",
-    desc: "Shaped a broad software offer into a clearer digital front door built for trust, scanning, and action.",
+    title: "OLA-Wear-It-Your-Way",
+    img: olaWiwy,
+    features: ["WordPress Ecommerce", "Product Catalog", "Shopping Cart", "Customer Accounts", "Mobile-First Design", "Inclusive Branding"],
+    link: "https://olawearityourway.com/",
+    desc: "A modern WordPress ecommerce website for a premium satin lifestyle brand offering stylish bonnets, robes, and pyjamas designed for comfort, hair protection, and everyday self-care. Features clean responsive design, product categories for bonnets, robes, and pyjamas, with product pages including descriptions, prices, sizes, colours, and key benefits.",
   },
 ];
 
@@ -40,7 +33,7 @@ const Projects = () => {
     <section id="project" className="py-28 mx-auto max-w-container lgl:px-10 border-b border-white/10">
       <div className="flex items-end justify-between gap-6 mb-16">
         <div><div className="eyebrow mb-4">02 / Selected work</div><h2 className="text-4xl md:text-6xl font-extrabold tracking-[-.07em]">Built for brands<br className="hidden md:block" /> that move.</h2></div>
-        <a href="mailto:femmaje@gmail.com" className="pill hidden md:block hover:border-textGold hover:text-textGold">Get in touch ↗</a>
+        <a href="mailto:femmaje@gmail.com" className="pill hidden md:block hover:border-textGold hover:text-textGold">Get in touch \u2197</a>
       </div>
       <div className="flex flex-col items-center justify-center w-full gap-24">
         {projects.map((project, index) => (
@@ -97,7 +90,7 @@ const Projects = () => {
                   href={project.link}
                   target="_blank"
                 >
-                   <span className="text-sm font-semibold tracking-wide">View live project ↗</span>
+                   <span className="text-sm font-semibold tracking-wide">View live project \u2197</span>
                 </a>
               </div>
             </div>

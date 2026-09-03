@@ -44,7 +44,17 @@ const HeroScroll = () => {
             insetXRange={[30, 0]}
             roundednessRange={[500, 12]}
           >
-            <HeroVideo src="https://assets.mixkit.co/videos/45378/45378-720.mp4" />
+            <HeroVideo
+              src="/assets/videos/designer-desk.mp4"
+              preload="auto"
+              aria-hidden="true"
+              className="saturate-[.92]"
+            />
+            {/* Brand-cohesion vignette: melts the footage into the hero palette */}
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-0 z-20 bg-[radial-gradient(85%_85%_at_50%_50%,transparent_52%,rgba(11,13,12,.55)_100%)]"
+            />
           </ContainerInset>
         </ContainerSticky>
       </ContainerScroll>
