@@ -56,7 +56,7 @@ export function AboutSection() {
               size={"lg"}
               className="border border-textGold text-textGold bg-transparent hover:bg-hoverColor rounded-[40px]"
             >
-              Let\u2019s work together \u2197
+              Let’s work together ↗
             </Button>
           </a>
         </div>

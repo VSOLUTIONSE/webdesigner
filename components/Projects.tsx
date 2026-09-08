@@ -1,10 +1,39 @@
 "use client";
 
-import { rifthub, drmoz, olaWiwy } from "@/lib/assets";
-import Image from "next/image";
+import { rifthub, drmoz, olaWiwy, medspa } from "@/lib/assets";
+import Image, { type StaticImageData } from "next/image";
 import { motion } from "motion/react";
 
-const projects = [
+type Project = {
+  name?: string;
+  title: string;
+  img: StaticImageData;
+  features: string[];
+  link: string;
+  desc: string | string[];
+};
+
+const projects: Project[] = [
+  {
+    name: "Med Aesthetics",
+    title: "A clinic website that works as hard as you do",
+    img: medspa,
+    features: [
+      "Answers clients 24/7",
+      "Trained on Clinic PDFs",
+      "No Made-Up Answers",
+      "Booking CTA Links",
+      "Admin-Only Knowledge Base",
+      "Bespoke Clinical-Luxury Design",
+      "Fast on any device",
+      "Privacy & Terms Pages",
+    ],
+    link: "https://med-aesthetics.vercel.app/",
+    desc: [
+      "A premium online home that wins trust and turns visitors into bookings.",
+      "An AI assistant answers clients instantly at any hour — on-message, fully clinic-controlled, handling repetitive enquiries while the team is with patients.",
+    ],
+  },
   {
     title: "Rift Hub",
     img: rifthub,
@@ -33,7 +62,7 @@ const Projects = () => {
     <section id="project" className="py-28 mx-auto max-w-container lgl:px-10 border-b border-white/10">
       <div className="flex items-end justify-between gap-6 mb-16">
         <div><div className="eyebrow mb-4">02 / Selected work</div><h2 className="text-4xl md:text-6xl font-extrabold tracking-[-.07em]">Built for brands<br className="hidden md:block" /> that move.</h2></div>
-        <a href="mailto:femmaje@gmail.com" className="pill hidden md:block hover:border-textGold hover:text-textGold">Get in touch \u2197</a>
+        <a href="mailto:femmaje@gmail.com" className="pill hidden md:block hover:border-textGold hover:text-textGold">Get in touch ↗</a>
       </div>
       <div className="flex flex-col items-center justify-center w-full gap-24">
         {projects.map((project, index) => (
@@ -56,7 +85,7 @@ const Projects = () => {
                 <Image
                   className="object-contain w-full h-full"
                   src={project.img}
-                  alt={project.title}
+                  alt={project.name ?? project.title}
                   sizes="(max-width: 1280px) 100vw, 50vw"
                 />
               </div>
@@ -72,9 +101,11 @@ const Projects = () => {
                  <div className="eyebrow mb-3">0{index + 1} / Case study</div>
                  <h3 className="text-2xl md:text-4xl font-bold tracking-[-.05em]">{project.title}</h3>
               </div>
-               <p className="bg-[#18231b] border border-white/10 text-sm md:text-base p-5 md:p-6 rounded-2xl text-textDark leading-relaxed">
-                {project.desc}
-              </p>
+               <div className="flex flex-col gap-3 bg-[#18231b] border border-white/10 text-sm md:text-base p-5 md:p-6 rounded-2xl text-textDark leading-relaxed">
+                {(Array.isArray(project.desc) ? project.desc : [project.desc]).map((paragraph) => (
+                  <p key={paragraph}>{paragraph}</p>
+                ))}
+              </div>
               <ul
                 className={`flex flex-wrap gap-1 text-xs tracking-wide md:text-sm font-titleFont md:gap-2 text-textDark ${
                   index % 2 === 0 ? "xl:justify-end" : ""
@@ -90,7 +121,7 @@ const Projects = () => {
                   href={project.link}
                   target="_blank"
                 >
-                   <span className="text-sm font-semibold tracking-wide">View live project \u2197</span>
+                   <span className="text-sm font-semibold tracking-wide">View live project ↗</span>
                 </a>
               </div>
             </div>

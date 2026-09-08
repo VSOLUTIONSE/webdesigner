@@ -6,5 +6,6 @@ import varysoft from "@/public/assets/images/varysoft.png";
 import rifthub from "@/public/assets/images/rifthub.png";
 import drmoz from "@/public/assets/images/drmoz.png";
 import olaWiwy from "@/public/assets/images/ola-wiyw.png";
+import medspa from "@/public/assets/images/medspa.png";
 
-export { bioImg, VALanding, landingPromptEng, landingRiftStories, varysoft, rifthub, drmoz, olaWiwy };
+export { bioImg, VALanding, landingPromptEng, landingRiftStories, varysoft, rifthub, drmoz, olaWiwy, medspa };
