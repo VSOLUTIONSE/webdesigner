@@ -13,7 +13,7 @@ const Footer = () => {
       transition={{ duration: 0.5 }}
       className="flex flex-col md:flex-row items-start md:items-center justify-between w-full gap-8 py-10 border-t border-white/10"
     >
-      <div><p className="font-extrabold tracking-[-.05em] text-xl">F<span className="text-textGold">.</span>E</p><p className="mt-2 text-xs text-textDark"> 2026 Favour Emmanuel. Designed to move businesses forward.</p></div>
+      <div><p className="font-extrabold tracking-[-.05em] text-xl">F<span className="text-textGold">.</span>E</p><p className="mt-2 text-xs text-textDark"> 2026 Favour Emmanuel. Designed and built by me.</p></div>
       <div className="flex gap-3">
       <a href="https://github.com/VSOLUTIONSE" target="_blank" rel="noreferrer" aria-label="GitHub">
         <span className="w-10 h-10 text-xl bg-bodyColor border-[1px] border-zinc-700 hover:border-textGreen text-zinc-200 rounded-full inline-flex items-center justify-center hover:text-textGreen cursor-pointer hover:-translate-y-2 transition-all duration-300">

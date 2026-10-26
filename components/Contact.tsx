@@ -15,7 +15,7 @@ const Contact = () => {
         transition={{ duration: 0.5 }}
         className="flex items-center text-lg font-semibold tracking-wide font-titleFont text-textGold"
       >
-        <span className="eyebrow">03 / Start a conversation</span>
+        <span className="eyebrow">05 / Start a conversation</span>
       </motion.p>
       <motion.h2
         initial={{ opacity: 0, y: 20 }}
@@ -23,7 +23,7 @@ const Contact = () => {
         viewport={{ once: true }}
         transition={{ duration: 0.5, delay: 0.1 }}
         className="text-4xl font-semibold sml:text-5xl font-titleFont"
-        >Let’s build something<br className="md:hidden" /> people choose.</motion.h2>
+        >Tell me what's not<br className="md:hidden" /> working.</motion.h2>
       <motion.p
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -31,9 +31,8 @@ const Contact = () => {
         transition={{ duration: 0.5, delay: 0.2 }}
         className="max-w-[600px] text-center text-textDark leading-relaxed"
       >
-        
-        If your website needs to do more than look good — if it needs to explain
-        the value, earn trust, and create momentum — let’s talk.
+        Send me your current site and what you wish it did better. I'll reply
+        with what I'd change and what it would take.
       </motion.p>
 
       <motion.a

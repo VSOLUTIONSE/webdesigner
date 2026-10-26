@@ -14,9 +14,9 @@ export function AboutSection() {
         <div className="relative overflow-visible">
           <div className="flex gap-6 bg-[#18231b] border border-white/10 w-full max-w-xl mx-auto h-fit p-8 md:p-10 items-end text-xl font-bold md:text-2xl lg:text-3xl rounded-2xl">
 <div className="font-semibold text-xl text-textLight">
-              <div>/ Bespoke Website Design</div>
-              <div>/ Premium Tailored Web Solutions</div>
-              <div>/ AI-Powered Features</div>
+              <div>/ Website design &amp; build</div>
+              <div>/ Redesigns &amp; rebuilds</div>
+              <div>/ AI chat &amp; booking features</div>
             </div>
           </div>
           <div className="hidden md:flex absolute right-0 top-0 w-fit max-h-[500px] bg-[#0b1387]/30">
@@ -47,7 +47,8 @@ export function AboutSection() {
         <div className="md:mt-[450px] mt-10">
            <p className="eyebrow mx-auto mb-5 text-center">A small practice with a large attention span</p>
           <p className="mx-auto max-w-3xl text-center text-2xl md:text-4xl font-semibold leading-tight tracking-[-.05em] text-textLight">
-             I help businesses turn a good offer into a digital experience people can understand, trust, and act on.
+             I help organisations explain what they do, so the right people
+             get it and get in touch.
           </p>
         </div>
         <div className="flex justify-center pt-6">
@@ -98,7 +99,7 @@ export function AboutSection() {
 
             <div className="mt-3 md:text-right">
               <h2 className="text-3xl md:text-5xl uppercase tracking-[-4px] text-textLight">
-                 Digital experiences with intent
+                 Sites that earn their keep
               </h2>
             </div>
           </div>

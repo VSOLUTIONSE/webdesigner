@@ -13,19 +13,19 @@ const steps = [
     number: "02",
     title: "Design",
     description:
-      "We turn the value into a focused story and a visual direction people can understand quickly.",
+      "We agree on what the site says, in what order, and what it should look like.",
   },
   {
     number: "03",
     title: "Build",
     description:
-      "Clean, responsive code ships in focused increments, so progress stays visible and useful.",
+      "I build in small pieces and show you as I go, so you're never waiting on a big reveal.",
   },
   {
     number: "04",
     title: "Launch",
     description:
-      "We refine the details, remove friction, and leave you with a site ready for real customers.",
+      "We test the flows, fix what gets in the way, and hand over a site you can run yourself.",
   },
 ];
 

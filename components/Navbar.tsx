@@ -19,8 +19,6 @@ const Navbar = () => {
     elem?.scrollIntoView({
       behavior: "smooth",
     });
-
-    // Update the class name of the clicked link
     const links = document.querySelectorAll(".nav-link");
     links.forEach((link) => {
       link.classList.remove("active");
@@ -30,14 +28,12 @@ const Navbar = () => {
 
   function handleClick(e: any) {
     if (e.target.contains(ref.current)) {
-      // do something with myRef.current
       setShow(false);
     }
   }
   return (
     <div className="w-full h-[72px] sticky top-0 z-50 bg-bodyColor/90 backdrop-blur-xl border-b border-white/10 px-5">
       <div className="flex items-center justify-between h-full py-1 mx-auto max-w-container font-titleFont ">
-        {/* ============ Logo Start here ============ */}
         <Link href="/" className="flex items-center gap-2">
           <motion.div
             initial={{ opacity: 0 }}
@@ -45,12 +41,9 @@ const Navbar = () => {
             transition={{ duration: 0.1 }}
             className="font-extrabold tracking-[-.08em] text-textLight"
           >
-            {/* <Image className="w-14" src={logo} alt="logo" /> */}
              F<span className="text-textGold">.</span>E
           </motion.div>
         </Link>
-        {/* ============ Logo End here ============== */}
-        {/* ============ ListItem Start here ======== */}
          <div className="items-center hidden mdl:inline-flex gap-8">
            <ul className="flex text-[11px] uppercase tracking-widest gap-7">
             <Link
@@ -118,7 +111,6 @@ const Navbar = () => {
             </motion.button>
           </a>
         </div>
-        {/* ============== Small Icon Start here =========== */}
         <div
           onClick={() => setShow(true)}
           className="flex flex-col items-center justify-between w-6 h-5 overflow-hidden text-4xl cursor-pointer mdl:hidden text-textGold group"
@@ -263,9 +255,6 @@ const Navbar = () => {
             </motion.div>
           </div>
         )}
-        {/* ============== Small Icon End here ============= */}
-
-        {/* ============ ListItem End here ========== */}
       </div>
     </div>
   );

@@ -7,29 +7,29 @@ const services = [
     number: "01",
     title: "Web design & build",
     description:
-      "Premium marketing sites that make your offer easier to understand, trust, and choose.",
-    points: ["Clear positioning", "Responsive craft", "Conversion-minded build"],
+      "Marketing sites that explain your offer in the first scroll.",
+    points: ["Positioning pass", "Responsive build", "Enquiry flows"],
   },
   {
     number: "02",
     title: "Brand-led websites",
     description:
-      "A digital presence with enough character to be remembered and enough clarity to move people forward.",
-    points: ["Visual direction", "Story-led structure", "A sharper first impression"],
+      "Sites with a point of view, so you don't look like the template everyone else bought.",
+    points: ["Art direction", "Page structure", "Copy that sounds like you"],
   },
   {
     number: "03",
     title: "Product interfaces",
     description:
-      "Calmer, more useful interfaces for products that need to turn complexity into confidence.",
-    points: ["User-first flows", "Accessible UI", "Focused interaction"],
+      "App and dashboard screens that make dense information easy to scan.",
+    points: ["Flows & wireframes", "Accessible components", "States & errors"],
   },
   {
     number: "04",
-    title: "Growth-ready polish",
+    title: "Launch polish",
     description:
-      "The last mile of detail that helps a good website feel faster, clearer, and ready for real customers.",
-    points: ["Performance care", "SEO foundations", "Launch support"],
+      "Speed, search basics, and launch fixes for a site that's already built.",
+    points: ["Page speed", "SEO basics", "Launch support"],
   },
 ];
 
@@ -42,13 +42,12 @@ const Services = () => {
       <div className="mb-14 max-w-2xl">
         <div className="eyebrow mb-4">01 / What I do</div>
         <h2 className="text-4xl font-extrabold tracking-[-.07em] md:text-6xl">
-          Services built for
-          <br className="hidden md:block" /> meaningful momentum.
+          Four ways to
+          <br className="hidden md:block" /> work together.
         </h2>
         <p className="mt-5 max-w-xl leading-relaxed text-textDark">
-          Not just a polished surface. Each engagement is shaped around the
-          customer need underneath the brief and the next business result it
-          should support.
+          Looking good is the floor. I start with what the site has to do for
+          you, then design toward that.
         </p>
       </div>
       <div className="grid gap-4 md:grid-cols-2">

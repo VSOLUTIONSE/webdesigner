@@ -22,19 +22,18 @@ const HeroScroll = () => {
           <ContainerAnimated className="flex flex-col items-center gap-2 text-center">
             <h1 className="flex flex-col text-5xl font-extrabold leading-[.9] tracking-[-.07em] sm:text-6xl md:text-8xl font-titleFont">
               <span>
-                Web Experiences
-                <span className="text-textGold lgl:text-8xl">.</span>
+                Websites that
               </span>
-                <span className="text-textGold">That move business<span className="text-textLight">.</span></span>
+                <span className="text-textGold">carry the message<span className="text-textLight">.</span></span>
             </h1>
             <p className="max-w-[42ch] text-base text-textDark">
-              I design and build premium websites that make your value clear,
-              your brand memorable, and the next step easier to take.
+              I design and build websites that make the message clear and
+              the next step easy.
             </p>
             <div className="mt-5 flex flex-wrap justify-center gap-5 text-left text-xs text-textDark">
-              <span><strong className="mr-1 text-2xl font-semibold text-textLight">4+</strong> years in the craft</span>
-              <span><strong className="mr-1 text-2xl font-semibold text-textLight">20+</strong> interfaces shipped</span>
-              <span><strong className="mr-1 text-2xl font-semibold text-textLight">1:1</strong> senior partnership</span>
+              <span><strong className="mr-1 text-2xl font-semibold text-textLight">4+</strong> years designing sites</span>
+              <span><strong className="mr-1 text-2xl font-semibold text-textLight">20+</strong> projects shipped</span>
+              <span><strong className="mr-1 text-2xl font-semibold text-textLight">1:1</strong> you work with me</span>
             </div>
           </ContainerAnimated>
 
@@ -50,7 +49,7 @@ const HeroScroll = () => {
               aria-hidden="true"
               className="saturate-[.92]"
             />
-            {/* Brand-cohesion vignette: melts the footage into the hero palette */}
+            {/* Vignette: fades the footage edges into the hero background */}
             <div
               aria-hidden="true"
               className="pointer-events-none absolute inset-0 z-20 bg-[radial-gradient(85%_85%_at_50%_50%,transparent_52%,rgba(11,13,12,.55)_100%)]"

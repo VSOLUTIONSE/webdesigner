@@ -17,9 +17,9 @@ const dmMono = DM_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Favour Emmanuel | Top Rated Web Developer",
+  title: "Favour Emmanuel | Web Designer & Developer",
   description:
-    "Favour Emmanuel designs and builds premium websites that make businesses easier to understand, trust, and choose.",
+    "Favour Emmanuel designs and builds websites that make your message clear and the next step easy.",
   icons: { icon: "/assets/images/bio.jpg" },
 };
 
