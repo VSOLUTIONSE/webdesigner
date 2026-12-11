@@ -15,7 +15,7 @@ const Contact = () => {
         transition={{ duration: 0.5 }}
         className="flex items-center text-lg font-semibold tracking-wide font-titleFont text-textGold"
       >
-        <span className="eyebrow">05 / Start a conversation</span>
+        <span className="eyebrow">Start a conversation</span>
       </motion.p>
       <motion.h2
         initial={{ opacity: 0, y: 20 }}
@@ -43,7 +43,7 @@ const Contact = () => {
         href="mailto:femmaje@gmail.com"
       >
         <button className="w-40 mt-6 text-sm tracking-wider duration-300 border rounded-md h-14 border-textGold font-titleFont text-textGold hover:bg-hoverColor">
-          Start a conversation ↗
+          Start a conversation
         </button>
       </motion.a>
     </section>

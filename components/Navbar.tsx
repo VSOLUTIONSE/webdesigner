@@ -107,7 +107,7 @@ const Navbar = () => {
               transition={{ delay: 0.5 }}
               className="px-4 py-2 rounded-[40px] text-textGold text-[13px] border border-textGold hover:bg-hoverColor duration-300"
             >
-               Start a project ↗
+               Start a project
             </motion.button>
           </a>
         </div>

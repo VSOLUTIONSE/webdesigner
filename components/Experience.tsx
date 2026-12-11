@@ -44,41 +44,40 @@ const Experience = () => {
   return (
     <section
       id="experience"
-      className="px-4 py-28 mx-auto max-w-containerxs lgl:py-36 border-b border-white/10"
+      className="mx-auto max-w-container border-b border-white/10 py-28 lgl:px-10 lgl:py-36"
     >
-        <div className="eyebrow mb-4">02 / Selected experience</div>
+      <div className="mb-14">
+        <div className="eyebrow mb-4">Selected experience</div>
         <h2 className="text-4xl md:text-6xl font-extrabold tracking-[-.07em]">Teams I've worked with.</h2>
         <p className="mt-5 max-w-xl text-textDark">Brands, clinics, and product teams. I care more about whether the site works than whether it wins awards.</p>
-      <div className="grid md:grid-cols-2 gap-x-16 mt-14 border-t border-white/10">
-        <motion.ul
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true }}
-          variants={{
-            hidden: {},
-            visible: { transition: { staggerChildren: 0.15 } },
-          }}
-          className="grid md:grid-cols-2 gap-x-16 w-full"
-        >
-          {companies.map((company, index) => (
-            <motion.li
-              key={company.name}
-              variants={{
-                hidden: { opacity: 0, y: 20 },
-                visible: { opacity: 1, y: 0 },
-              }}
-              className="flex flex-col items-start gap-3 border-b border-white/10 py-7 text-textDark transition-colors duration-300 cursor-default hover:text-textLight"
-            >
-              <span className="flex w-full items-center justify-between text-xl font-semibold tracking-tight text-textLight md:text-2xl">
-                {company.name}
-                <span className="eyebrow">0{index + 1}</span>
-              </span>
-              <span className="eyebrow text-textGold/80">{company.focus}</span>
-              <span className="max-w-lg text-sm leading-relaxed text-textDark">{company.outcome}</span>
-            </motion.li>
-          ))}
-        </motion.ul>
       </div>
+      <motion.ul
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true }}
+        variants={{
+          hidden: {},
+          visible: { transition: { staggerChildren: 0.15 } },
+        }}
+        className="grid md:grid-cols-2 gap-x-16 border-t border-white/10"
+      >
+        {companies.map((company) => (
+          <motion.li
+            key={company.name}
+            variants={{
+              hidden: { opacity: 0, y: 20 },
+              visible: { opacity: 1, y: 0 },
+            }}
+            className="group flex flex-col items-start gap-3 border-b border-white/10 py-7 text-textDark transition-colors duration-300 cursor-default hover:text-textLight"
+          >
+            <span className="flex w-full items-center gap-4 text-xl font-semibold tracking-tight text-textLight md:text-2xl">
+              {company.name}
+            </span>
+            <span className="eyebrow text-textGold/80">{company.focus}</span>
+            <span className="max-w-lg text-sm leading-relaxed text-textDark">{company.outcome}</span>
+          </motion.li>
+        ))}
+      </motion.ul>
     </section>
   );
 };

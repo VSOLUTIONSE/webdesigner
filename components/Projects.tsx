@@ -1,6 +1,6 @@
 "use client";
 
-import { rifthub, drmoz, olaWiwy, medspa } from "@/lib/assets";
+import { rifthub, drmoz, olaWiwy, medspa, hashmedia } from "@/lib/assets";
 import Image, { type StaticImageData } from "next/image";
 import { motion } from "motion/react";
 
@@ -27,6 +27,20 @@ const projects: Project[] = [
     ],
     link: "https://olawearityourway.com/",
     desc: "A WordPress ecommerce site for a satin lifestyle brand selling bonnets, robes, and pyjamas. Product pages carry descriptions, prices, sizes, colours, and benefits, and the categories keep the catalogue easy to browse.",
+  },
+  {
+    title: "Hash Media",
+    img: hashmedia,
+    features: [
+      "WordPress Conversion",
+      "Agency Redesign",
+      "Lead Capture Forms",
+      "Service & Pricing Pages",
+      "Responsive Build",
+      "CMS Content",
+    ],
+    link: "https://hashmedia.agency/hashmedia-wp-conversion/",
+    desc: "A redesign for Hash Media, a Sydney digital marketing agency doing targeted outreach, lead generation, and SEO. Bold gradient hero, oversized display type, and a full set of service and work pages, then rebuilt in WordPress so the team can publish its own case studies and posts.",
   },
   {
     title: "Dr Moz Aesthetics",
@@ -84,7 +98,7 @@ const Projects = () => {
     >
       <div className="flex items-end justify-between gap-6 mb-16">
         <div>
-          <div className="eyebrow mb-4">03 / Selected work</div>
+          <div className="eyebrow mb-4">Selected work</div>
           <h2 className="text-4xl md:text-6xl font-extrabold tracking-[-.07em]">
             Sites I've built
             <br className="hidden md:block" /> and shipped.
@@ -94,7 +108,7 @@ const Projects = () => {
           href="mailto:femmaje@gmail.com"
           className="pill hidden md:block hover:border-textGold hover:text-textGold"
         >
-          Get in touch ↗
+          Get in touch
         </a>
       </div>
       <div className="flex flex-col items-center justify-center w-full gap-24">
@@ -131,7 +145,7 @@ const Projects = () => {
               }`}
             >
               <div>
-                <div className="eyebrow mb-3">0{index + 1} / Case study</div>
+                <div className="eyebrow mb-3">Case study</div>
                 <h3 className="text-2xl md:text-4xl font-bold tracking-[-.05em]">
                   {project.title}
                 </h3>
@@ -162,7 +176,7 @@ const Projects = () => {
                   target="_blank"
                 >
                   <span className="text-sm font-semibold tracking-wide">
-                    View live project ↗
+                    See live
                   </span>
                 </a>
               </div>

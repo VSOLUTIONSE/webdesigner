@@ -1,8 +1,7 @@
 import React from "react";
-import { ArrowDownRight } from "@aliimam/icons";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
-import { bioImg, rifthub, drmoz, olaWiwy } from "@/lib/assets";
+import { bioImg, rifthub, drmoz, olaWiwy, hashmedia } from "@/lib/assets";
 
 export function AboutSection() {
   return (
@@ -57,7 +56,7 @@ export function AboutSection() {
               size={"lg"}
               className="border border-textGold text-textGold bg-transparent hover:bg-hoverColor rounded-[40px]"
             >
-              Let’s work together ↗
+              Let’s work together
             </Button>
           </a>
         </div>
@@ -88,13 +87,20 @@ export function AboutSection() {
                 sizes="240px"
               />
             </div>
+            <div className="w-60 h-36 absolute left-[4.5rem] -top-[4.5rem] shadow-lg border border-textGold/20 rounded-md overflow-hidden mb-8 md:mb-0">
+              <Image
+                src={hashmedia}
+                alt="Hash Media"
+                className="w-full h-full object-cover"
+                sizes="240px"
+              />
+            </div>
           </div>
           <div>
             <div className="flex items-center md:justify-end gap-2">
               <span className="text-lg font-medium tracking-wider text-textDark">
                  SELECTED WORK
               </span>
-              <ArrowDownRight className="w-6 h-6 text-textGold" />
             </div>
 
             <div className="mt-3 md:text-right">
